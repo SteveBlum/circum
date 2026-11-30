@@ -68,5 +68,11 @@
     "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
     "whatwg-fetch": "^3.6.20"
+  },
+  "allowScripts": {
+    "@openapitools/openapi-generator-cli@2.43.0": true,
+    "@parcel/watcher@2.6.0": true,
+    "cypress@16.3.0": true,
+    "unrs-resolver@1.12.2": true
   }
 }
