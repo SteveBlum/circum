@@ -42,8 +42,6 @@ export interface Settings {
  * A model to manage Configuration of circum
  */
 export class ConfigModel extends Model<() => Settings> {
-    // Nothing really to say here
-    // eslint-disable-next-line jsdoc/require-jsdoc
     constructor() {
         super(ConfigModel.getterFunction(ConfigModel.load()));
     }
