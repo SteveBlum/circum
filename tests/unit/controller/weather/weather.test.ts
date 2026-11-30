@@ -1,4 +1,5 @@
 /* eslint-disable @typescript-eslint/no-unsafe-call */
+/* eslint-disable @typescript-eslint/no-unsafe-class-instance-assignment */
 import { WeatherController } from "../../../../src/controller/frames/weather/Weather";
 import { V1ForecastGet200Response } from "../../../../src/controller/frames/weather/open-meteo-client";
 import { Model } from "../../../../src/models/model";
